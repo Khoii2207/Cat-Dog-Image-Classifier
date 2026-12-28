@@ -2,6 +2,8 @@
 
 A Deep Learning project designed to classify images using a Convolutional Neural Network (CNN). This repository serves as an educational implementation to understand the fundamentals of computer vision, neural network architectures, and image processing workflows.
 
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/3e1502d7-e9ed-4fbf-805c-913d6426aeae" />
+
 ## 🚀 Features
 
 * **Image Classification:** Accurately classifies input images (specifically tested on external dog images) using a trained CNN model.
